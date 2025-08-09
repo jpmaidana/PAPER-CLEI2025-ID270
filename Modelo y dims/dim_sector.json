@@ -1,0 +1,142 @@
+[
+  {
+    "sector_id": 1,
+    "nombre_sector": "Sector A",
+    "centro_comercial_id": 11,
+    "nivel_planta": "Primer Piso",
+    "tipo_sector": "Comidas"
+  },
+  {
+    "sector_id": 2,
+    "nombre_sector": "Sector B",
+    "centro_comercial_id": 13,
+    "nivel_planta": "Primer Piso",
+    "tipo_sector": "Entretenimiento"
+  },
+  {
+    "sector_id": 3,
+    "nombre_sector": "Sector C",
+    "centro_comercial_id": 10,
+    "nivel_planta": "Tercer Piso",
+    "tipo_sector": "Comidas"
+  },
+  {
+    "sector_id": 4,
+    "nombre_sector": "Sector D",
+    "centro_comercial_id": 3,
+    "nivel_planta": "Planta Baja",
+    "tipo_sector": "Comidas"
+  },
+  {
+    "sector_id": 5,
+    "nombre_sector": "Sector E",
+    "centro_comercial_id": 20,
+    "nivel_planta": "Planta Baja",
+    "tipo_sector": "Comercial"
+  },
+  {
+    "sector_id": 6,
+    "nombre_sector": "Sector F",
+    "centro_comercial_id": 18,
+    "nivel_planta": "Primer Piso",
+    "tipo_sector": "Entretenimiento"
+  },
+  {
+    "sector_id": 7,
+    "nombre_sector": "Sector G",
+    "centro_comercial_id": 9,
+    "nivel_planta": "Primer Piso",
+    "tipo_sector": "Comidas"
+  },
+  {
+    "sector_id": 8,
+    "nombre_sector": "Sector H",
+    "centro_comercial_id": 3,
+    "nivel_planta": "Primer Piso",
+    "tipo_sector": "Comidas"
+  },
+  {
+    "sector_id": 9,
+    "nombre_sector": "Sector I",
+    "centro_comercial_id": 10,
+    "nivel_planta": "Primer Piso",
+    "tipo_sector": "Comidas"
+  },
+  {
+    "sector_id": 10,
+    "nombre_sector": "Sector J",
+    "centro_comercial_id": 18,
+    "nivel_planta": "Segundo Piso",
+    "tipo_sector": "Entretenimiento"
+  },
+  {
+    "sector_id": 11,
+    "nombre_sector": "Sector K",
+    "centro_comercial_id": 17,
+    "nivel_planta": "Planta Baja",
+    "tipo_sector": "Entretenimiento"
+  },
+  {
+    "sector_id": 12,
+    "nombre_sector": "Sector L",
+    "centro_comercial_id": 18,
+    "nivel_planta": "Segundo Piso",
+    "tipo_sector": "Entretenimiento"
+  },
+  {
+    "sector_id": 13,
+    "nombre_sector": "Sector M",
+    "centro_comercial_id": 4,
+    "nivel_planta": "Primer Piso",
+    "tipo_sector": "Comidas"
+  },
+  {
+    "sector_id": 14,
+    "nombre_sector": "Sector N",
+    "centro_comercial_id": 4,
+    "nivel_planta": "Planta Baja",
+    "tipo_sector": "Entretenimiento"
+  },
+  {
+    "sector_id": 15,
+    "nombre_sector": "Sector O",
+    "centro_comercial_id": 18,
+    "nivel_planta": "Primer Piso",
+    "tipo_sector": "Comidas"
+  },
+  {
+    "sector_id": 16,
+    "nombre_sector": "Sector P",
+    "centro_comercial_id": 10,
+    "nivel_planta": "Primer Piso",
+    "tipo_sector": "Entretenimiento"
+  },
+  {
+    "sector_id": 17,
+    "nombre_sector": "Sector Q",
+    "centro_comercial_id": 11,
+    "nivel_planta": "Primer Piso",
+    "tipo_sector": "Entretenimiento"
+  },
+  {
+    "sector_id": 18,
+    "nombre_sector": "Sector R",
+    "centro_comercial_id": 9,
+    "nivel_planta": "Tercer Piso",
+    "tipo_sector": "Comidas"
+  },
+  {
+    "sector_id": 19,
+    "nombre_sector": "Sector S",
+    "centro_comercial_id": 2,
+    "nivel_planta": "Planta Baja",
+    "tipo_sector": "Entretenimiento"
+  },
+  {
+    "sector_id": 20,
+    "nombre_sector": "Sector T",
+    "centro_comercial_id": 14,
+    "nivel_planta": "Segundo Piso",
+    "tipo_sector": "Comercial"
+  }
+]

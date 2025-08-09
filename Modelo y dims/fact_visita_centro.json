@@ -1,0 +1,202 @@
+[
+  {
+    "visita_id": 1,
+    "persona_id": 15,
+    "vehiculo_id": 8,
+    "centro_comercial_id": 8,
+    "fecha_id": 20250704,
+    "hora_entrada": "2025-07-04 15:55:02",
+    "hora_salida": "2025-07-04 18:55:02",
+    "duracion_minutos": 180
+  },
+  {
+    "visita_id": 2,
+    "persona_id": 3,
+    "vehiculo_id": null,
+    "centro_comercial_id": 9,
+    "fecha_id": 20250701,
+    "hora_entrada": "2025-07-01 19:12:25",
+    "hora_salida": "2025-07-01 21:12:25",
+    "duracion_minutos": 120
+  },
+  {
+    "visita_id": 3,
+    "persona_id": null,
+    "vehiculo_id": 9,
+    "centro_comercial_id": 6,
+    "fecha_id": 20250712,
+    "hora_entrada": "2025-07-12 19:32:25",
+    "hora_salida": "2025-07-12 21:32:25",
+    "duracion_minutos": 120
+  },
+  {
+    "visita_id": 4,
+    "persona_id": 11,
+    "vehiculo_id": 17,
+    "centro_comercial_id": 4,
+    "fecha_id": 20250719,
+    "hora_entrada": "2025-07-19 13:02:06",
+    "hora_salida": "2025-07-19 15:32:06",
+    "duracion_minutos": 150
+  },
+  {
+    "visita_id": 5,
+    "persona_id": 1,
+    "vehiculo_id": 18,
+    "centro_comercial_id": 7,
+    "fecha_id": 20250713,
+    "hora_entrada": "2025-07-13 18:12:16",
+    "hora_salida": "2025-07-13 18:57:16",
+    "duracion_minutos": 45
+  },
+  {
+    "visita_id": 6,
+    "persona_id": 4,
+    "vehiculo_id": null,
+    "centro_comercial_id": 10,
+    "fecha_id": 20250712,
+    "hora_entrada": "2025-07-12 15:04:42",
+    "hora_salida": "2025-07-12 17:04:42",
+    "duracion_minutos": 120
+  },
+  {
+    "visita_id": 7,
+    "persona_id": 10,
+    "vehiculo_id": 7,
+    "centro_comercial_id": 14,
+    "fecha_id": 20250717,
+    "hora_entrada": "2025-07-17 13:42:26",
+    "hora_salida": "2025-07-17 15:42:26",
+    "duracion_minutos": 120
+  },
+  {
+    "visita_id": 8,
+    "persona_id": 10,
+    "vehiculo_id": 1,
+    "centro_comercial_id": 10,
+    "fecha_id": 20250713,
+    "hora_entrada": "2025-07-13 19:47:57",
+    "hora_salida": "2025-07-13 21:02:57",
+    "duracion_minutos": 75
+  },
+  {
+    "visita_id": 9,
+    "persona_id": 15,
+    "vehiculo_id": null,
+    "centro_comercial_id": 17,
+    "fecha_id": 20250710,
+    "hora_entrada": "2025-07-10 12:27:50",
+    "hora_salida": "2025-07-10 14:27:50",
+    "duracion_minutos": 120
+  },
+  {
+    "visita_id": 10,
+    "persona_id": 20,
+    "vehiculo_id": 8,
+    "centro_comercial_id": 10,
+    "fecha_id": 20250716,
+    "hora_entrada": "2025-07-16 20:10:42",
+    "hora_salida": "2025-07-16 21:10:42",
+    "duracion_minutos": 60
+  },
+  {
+    "visita_id": 11,
+    "persona_id": 16,
+    "vehiculo_id": null,
+    "centro_comercial_id": 3,
+    "fecha_id": 20250708,
+    "hora_entrada": "2025-07-08 12:09:01",
+    "hora_salida": "2025-07-08 12:54:01",
+    "duracion_minutos": 45
+  },
+  {
+    "visita_id": 12,
+    "persona_id": 13,
+    "vehiculo_id": 8,
+    "centro_comercial_id": 5,
+    "fecha_id": 20250715,
+    "hora_entrada": "2025-07-15 15:56:40",
+    "hora_salida": "2025-07-15 17:26:40",
+    "duracion_minutos": 90
+  },
+  {
+    "visita_id": 13,
+    "persona_id": 17,
+    "vehiculo_id": 18,
+    "centro_comercial_id": 8,
+    "fecha_id": 20250701,
+    "hora_entrada": "2025-07-01 10:49:27",
+    "hora_salida": "2025-07-01 12:19:27",
+    "duracion_minutos": 90
+  },
+  {
+    "visita_id": 14,
+    "persona_id": 18,
+    "vehiculo_id": 15,
+    "centro_comercial_id": 20,
+    "fecha_id": 20250704,
+    "hora_entrada": "2025-07-04 16:08:51",
+    "hora_salida": "2025-07-04 19:08:51",
+    "duracion_minutos": 180
+  },
+  {
+    "visita_id": 15,
+    "persona_id": null,
+    "vehiculo_id": null,
+    "centro_comercial_id": 16,
+    "fecha_id": 20250717,
+    "hora_entrada": "2025-07-17 15:53:58",
+    "hora_salida": "2025-07-17 18:53:58",
+    "duracion_minutos": 180
+  },
+  {
+    "visita_id": 16,
+    "persona_id": 17,
+    "vehiculo_id": 8,
+    "centro_comercial_id": 9,
+    "fecha_id": 20250715,
+    "hora_entrada": "2025-07-15 13:48:15",
+    "hora_salida": "2025-07-15 15:28:15",
+    "duracion_minutos": 100
+  },
+  {
+    "visita_id": 17,
+    "persona_id": 11,
+    "vehiculo_id": null,
+    "centro_comercial_id": 3,
+    "fecha_id": 20250715,
+    "hora_entrada": "2025-07-15 10:45:18",
+    "hora_salida": "2025-07-15 12:15:18",
+    "duracion_minutos": 90
+  },
+  {
+    "visita_id": 18,
+    "persona_id": 3,
+    "vehiculo_id": 11,
+    "centro_comercial_id": 18,
+    "fecha_id": 20250705,
+    "hora_entrada": "2025-07-05 11:14:24",
+    "hora_salida": "2025-07-05 12:29:24",
+    "duracion_minutos": 75
+  },
+  {
+    "visita_id": 19,
+    "persona_id": 19,
+    "vehiculo_id": null,
+    "centro_comercial_id": 1,
+    "fecha_id": 20250715,
+    "hora_entrada": "2025-07-15 15:03:13",
+    "hora_salida": "2025-07-15 17:33:13",
+    "duracion_minutos": 150
+  },
+  {
+    "visita_id": 20,
+    "persona_id": 13,
+    "vehiculo_id": null,
+    "centro_comercial_id": 14,
+    "fecha_id": 20250719,
+    "hora_entrada": "2025-07-19 15:30:00",
+    "hora_salida": "2025-07-19 17:30:00",
+    "duracion_minutos": 120
+  }
+]

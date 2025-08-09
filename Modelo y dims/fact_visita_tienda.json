@@ -1,0 +1,182 @@
+[
+  {
+    "visita_tienda_id": 1,
+    "tienda_id": 16,
+    "persona_id": 14,
+    "fecha_id": 20250718,
+    "hora_entrada_tienda": "2025-07-18 18:51:38",
+    "hora_salida_tienda": "2025-07-18 19:06:38",
+    "duracion_tienda_min": 15
+  },
+  {
+    "visita_tienda_id": 2,
+    "tienda_id": 13,
+    "persona_id": 15,
+    "fecha_id": 20250716,
+    "hora_entrada_tienda": "2025-07-16 10:24:21",
+    "hora_salida_tienda": "2025-07-16 11:24:21",
+    "duracion_tienda_min": 60
+  },
+  {
+    "visita_tienda_id": 3,
+    "tienda_id": 19,
+    "persona_id": 1,
+    "fecha_id": 20250705,
+    "hora_entrada_tienda": "2025-07-05 19:34:01",
+    "hora_salida_tienda": "2025-07-05 20:04:01",
+    "duracion_tienda_min": 30
+  },
+  {
+    "visita_tienda_id": 4,
+    "tienda_id": 15,
+    "persona_id": 9,
+    "fecha_id": 20250703,
+    "hora_entrada_tienda": "2025-07-03 20:27:08",
+    "hora_salida_tienda": "2025-07-03 21:57:08",
+    "duracion_tienda_min": 90
+  },
+  {
+    "visita_tienda_id": 5,
+    "tienda_id": 11,
+    "persona_id": 13,
+    "fecha_id": 20250713,
+    "hora_entrada_tienda": "2025-07-13 15:13:29",
+    "hora_salida_tienda": "2025-07-13 15:33:29",
+    "duracion_tienda_min": 20
+  },
+  {
+    "visita_tienda_id": 6,
+    "tienda_id": 16,
+    "persona_id": 18,
+    "fecha_id": 20250709,
+    "hora_entrada_tienda": "2025-07-09 16:16:53",
+    "hora_salida_tienda": "2025-07-09 16:26:53",
+    "duracion_tienda_min": 10
+  },
+  {
+    "visita_tienda_id": 7,
+    "tienda_id": 2,
+    "persona_id": 8,
+    "fecha_id": 20250702,
+    "hora_entrada_tienda": "2025-07-02 15:14:41",
+    "hora_salida_tienda": "2025-07-02 15:24:41",
+    "duracion_tienda_min": 10
+  },
+  {
+    "visita_tienda_id": 8,
+    "tienda_id": 5,
+    "persona_id": 4,
+    "fecha_id": 20250707,
+    "hora_entrada_tienda": "2025-07-07 10:39:09",
+    "hora_salida_tienda": "2025-07-07 10:54:09",
+    "duracion_tienda_min": 15
+  },
+  {
+    "visita_tienda_id": 9,
+    "tienda_id": 12,
+    "persona_id": 20,
+    "fecha_id": 20250719,
+    "hora_entrada_tienda": "2025-07-19 13:29:44",
+    "hora_salida_tienda": "2025-07-19 13:49:44",
+    "duracion_tienda_min": 20
+  },
+  {
+    "visita_tienda_id": 10,
+    "tienda_id": 1,
+    "persona_id": null,
+    "fecha_id": 20250704,
+    "hora_entrada_tienda": "2025-07-04 12:19:06",
+    "hora_salida_tienda": "2025-07-04 13:04:06",
+    "duracion_tienda_min": 45
+  },
+  {
+    "visita_tienda_id": 11,
+    "tienda_id": 7,
+    "persona_id": 8,
+    "fecha_id": 20250719,
+    "hora_entrada_tienda": "2025-07-19 20:58:24",
+    "hora_salida_tienda": "2025-07-19 21:28:24",
+    "duracion_tienda_min": 30
+  },
+  {
+    "visita_tienda_id": 12,
+    "tienda_id": 4,
+    "persona_id": 19,
+    "fecha_id": 20250704,
+    "hora_entrada_tienda": "2025-07-04 14:54:43",
+    "hora_salida_tienda": "2025-07-04 15:39:43",
+    "duracion_tienda_min": 45
+  },
+  {
+    "visita_tienda_id": 13,
+    "tienda_id": 12,
+    "persona_id": 11,
+    "fecha_id": 20250702,
+    "hora_entrada_tienda": "2025-07-02 15:34:27",
+    "hora_salida_tienda": "2025-07-02 16:34:27",
+    "duracion_tienda_min": 60
+  },
+  {
+    "visita_tienda_id": 14,
+    "tienda_id": 14,
+    "persona_id": null,
+    "fecha_id": 20250701,
+    "hora_entrada_tienda": "2025-07-01 16:52:31",
+    "hora_salida_tienda": "2025-07-01 17:02:31",
+    "duracion_tienda_min": 10
+  },
+  {
+    "visita_tienda_id": 15,
+    "tienda_id": 17,
+    "persona_id": null,
+    "fecha_id": 20250715,
+    "hora_entrada_tienda": "2025-07-15 12:27:11",
+    "hora_salida_tienda": "2025-07-15 13:27:11",
+    "duracion_tienda_min": 60
+  },
+  {
+    "visita_tienda_id": 16,
+    "tienda_id": 16,
+    "persona_id": 19,
+    "fecha_id": 20250709,
+    "hora_entrada_tienda": "2025-07-09 19:51:58",
+    "hora_salida_tienda": "2025-07-09 20:36:58",
+    "duracion_tienda_min": 45
+  },
+  {
+    "visita_tienda_id": 17,
+    "tienda_id": 3,
+    "persona_id": 15,
+    "fecha_id": 20250709,
+    "hora_entrada_tienda": "2025-07-09 15:54:15",
+    "hora_salida_tienda": "2025-07-09 17:24:15",
+    "duracion_tienda_min": 90
+  },
+  {
+    "visita_tienda_id": 18,
+    "tienda_id": 13,
+    "persona_id": 16,
+    "fecha_id": 20250708,
+    "hora_entrada_tienda": "2025-07-08 17:36:39",
+    "hora_salida_tienda": "2025-07-08 18:36:39",
+    "duracion_tienda_min": 60
+  },
+  {
+    "visita_tienda_id": 19,
+    "tienda_id": 9,
+    "persona_id": 20,
+    "fecha_id": 20250711,
+    "hora_entrada_tienda": "2025-07-11 12:31:13",
+    "hora_salida_tienda": "2025-07-11 12:51:13",
+    "duracion_tienda_min": 20
+  },
+  {
+    "visita_tienda_id": 20,
+    "tienda_id": 3,
+    "persona_id": 14,
+    "fecha_id": 20250709,
+    "hora_entrada_tienda": "2025-07-09 18:00:33",
+    "hora_salida_tienda": "2025-07-09 18:15:33",
+    "duracion_tienda_min": 15
+  }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "centro_comercial_id": 7,
+    "fecha_id": 20250714,
+    "visitas_totales": 108,
+    "visitantes_unicos": 98,
+    "permanencia_promedio_min": 93.6,
+    "transacciones_totales": 28,
+    "tasa_conversion_mall": 28.57
+  },
+  {
+    "centro_comercial_id": 9,
+    "fecha_id": 20250705,
+    "visitas_totales": 86,
+    "visitantes_unicos": 54,
+    "permanencia_promedio_min": 104.4,
+    "transacciones_totales": 10,
+    "tasa_conversion_mall": 18.52
+  },
+  {
+    "centro_comercial_id": 20,
+    "fecha_id": 20250719,
+    "visitas_totales": 197,
+    "visitantes_unicos": 174,
+    "permanencia_promedio_min": 80.2,
+    "transacciones_totales": 31,
+    "tasa_conversion_mall": 17.82
+  },
+  {
+    "centro_comercial_id": 10,
+    "fecha_id": 20250713,
+    "visitas_totales": 189,
+    "visitantes_unicos": 177,
+    "permanencia_promedio_min": 82.0,
+    "transacciones_totales": 138,
+    "tasa_conversion_mall": 77.97
+  },
+  {
+    "centro_comercial_id": 3,
+    "fecha_id": 20250720,
+    "visitas_totales": 70,
+    "visitantes_unicos": 70,
+    "permanencia_promedio_min": 100.1,
+    "transacciones_totales": 55,
+    "tasa_conversion_mall": 78.57
+  },
+  {
+    "centro_comercial_id": 20,
+    "fecha_id": 20250709,
+    "visitas_totales": 63,
+    "visitantes_unicos": 39,
+    "permanencia_promedio_min": 117.1,
+    "transacciones_totales": 14,
+    "tasa_conversion_mall": 35.9
+  },
+  {
+    "centro_comercial_id": 19,
+    "fecha_id": 20250719,
+    "visitas_totales": 60,
+    "visitantes_unicos": 60,
+    "permanencia_promedio_min": 106.6,
+    "transacciones_totales": 43,
+    "tasa_conversion_mall": 71.67
+  },
+  {
+    "centro_comercial_id": 19,
+    "fecha_id": 20250702,
+    "visitas_totales": 440,
+    "visitantes_unicos": 308,
+    "permanencia_promedio_min": 83.9,
+    "transacciones_totales": 240,
+    "tasa_conversion_mall": 77.92
+  },
+  {
+    "centro_comercial_id": 15,
+    "fecha_id": 20250709,
+    "visitas_totales": 142,
+    "visitantes_unicos": 122,
+    "permanencia_promedio_min": 92.6,
+    "transacciones_totales": 55,
+    "tasa_conversion_mall": 45.08
+  },
+  {
+    "centro_comercial_id": 16,
+    "fecha_id": 20250703,
+    "visitas_totales": 290,
+    "visitantes_unicos": 218,
+    "permanencia_promedio_min": 70.0,
+    "transacciones_totales": 104,
+    "tasa_conversion_mall": 47.71
+  },
+  {
+    "centro_comercial_id": 4,
+    "fecha_id": 20250706,
+    "visitas_totales": 218,
+    "visitantes_unicos": 182,
+    "permanencia_promedio_min": 82.2,
+    "transacciones_totales": 177,
+    "tasa_conversion_mall": 97.25
+  },
+  {
+    "centro_comercial_id": 13,
+    "fecha_id": 20250718,
+    "visitas_totales": 68,
+    "visitantes_unicos": 54,
+    "permanencia_promedio_min": 68.6,
+    "transacciones_totales": 5,
+    "tasa_conversion_mall": 9.26
+  },
+  {
+    "centro_comercial_id": 11,
+    "fecha_id": 20250704,
+    "visitas_totales": 445,
+    "visitantes_unicos": 370,
+    "permanencia_promedio_min": 106.9,
+    "transacciones_totales": 263,
+    "tasa_conversion_mall": 71.08
+  },
+  {
+    "centro_comercial_id": 1,
+    "fecha_id": 20250718,
+    "visitas_totales": 286,
+    "visitantes_unicos": 223,
+    "permanencia_promedio_min": 59.1,
+    "transacciones_totales": 13,
+    "tasa_conversion_mall": 5.83
+  },
+  {
+    "centro_comercial_id": 12,
+    "fecha_id": 20250720,
+    "visitas_totales": 437,
+    "visitantes_unicos": 389,
+    "permanencia_promedio_min": 78.2,
+    "transacciones_totales": 320,
+    "tasa_conversion_mall": 82.26
+  },
+  {
+    "centro_comercial_id": 2,
+    "fecha_id": 20250707,
+    "visitas_totales": 186,
+    "visitantes_unicos": 181,
+    "permanencia_promedio_min": 114.6,
+    "transacciones_totales": 33,
+    "tasa_conversion_mall": 18.23
+  },
+  {
+    "centro_comercial_id": 15,
+    "fecha_id": 20250716,
+    "visitas_totales": 112,
+    "visitantes_unicos": 68,
+    "permanencia_promedio_min": 98.2,
+    "transacciones_totales": 30,
+    "tasa_conversion_mall": 44.12
+  },
+  {
+    "centro_comercial_id": 10,
+    "fecha_id": 20250718,
+    "visitas_totales": 57,
+    "visitantes_unicos": 51,
+    "permanencia_promedio_min": 52.0,
+    "transacciones_totales": 26,
+    "tasa_conversion_mall": 50.98
+  },
+  {
+    "centro_comercial_id": 4,
+    "fecha_id": 20250715,
+    "visitas_totales": 110,
+    "visitantes_unicos": 107,
+    "permanencia_promedio_min": 56.5,
+    "transacciones_totales": 106,
+    "tasa_conversion_mall": 99.07
+  },
+  {
+    "centro_comercial_id": 10,
+    "fecha_id": 20250717,
+    "visitas_totales": 411,
+    "visitantes_unicos": 315,
+    "permanencia_promedio_min": 107.6,
+    "transacciones_totales": 212,
+    "tasa_conversion_mall": 67.3
+  }
+]

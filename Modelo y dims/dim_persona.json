@@ -1,0 +1,142 @@
+[
+  {
+    "persona_id": 1,
+    "nombre": "Alberto Soto",
+    "genero": "Masculino",
+    "edad_rango": "26-35",
+    "ciudad_residencia": "Ciudad A"
+  },
+  {
+    "persona_id": 2,
+    "nombre": "Beatriz Castro",
+    "genero": "Femenino",
+    "edad_rango": "18-25",
+    "ciudad_residencia": "Ciudad C"
+  },
+  {
+    "persona_id": 3,
+    "nombre": "Ana Díaz",
+    "genero": "Femenino",
+    "edad_rango": "26-35",
+    "ciudad_residencia": "Ciudad A"
+  },
+  {
+    "persona_id": 4,
+    "nombre": "Alberto Castro",
+    "genero": "Masculino",
+    "edad_rango": "26-35",
+    "ciudad_residencia": "Ciudad C"
+  },
+  {
+    "persona_id": 5,
+    "nombre": "Ignacio Muñoz",
+    "genero": "Masculino",
+    "edad_rango": "26-35",
+    "ciudad_residencia": "Ciudad B"
+  },
+  {
+    "persona_id": 6,
+    "nombre": "Alberto López",
+    "genero": "Masculino",
+    "edad_rango": "51-65",
+    "ciudad_residencia": "Ciudad B"
+  },
+  {
+    "persona_id": 7,
+    "nombre": "Daniela Rojas",
+    "genero": "Femenino",
+    "edad_rango": "18-25",
+    "ciudad_residencia": "Ciudad A"
+  },
+  {
+    "persona_id": 8,
+    "nombre": "Fernanda Rojas",
+    "genero": "Femenino",
+    "edad_rango": "36-50",
+    "ciudad_residencia": "Ciudad A"
+  },
+  {
+    "persona_id": 9,
+    "nombre": "Ignacio Díaz",
+    "genero": "Masculino",
+    "edad_rango": "51-65",
+    "ciudad_residencia": "Ciudad A"
+  },
+  {
+    "persona_id": 10,
+    "nombre": "Javier Rojas",
+    "genero": "Masculino",
+    "edad_rango": "26-35",
+    "ciudad_residencia": "Ciudad C"
+  },
+  {
+    "persona_id": 11,
+    "nombre": "Daniela Soto",
+    "genero": "Femenino",
+    "edad_rango": "18-25",
+    "ciudad_residencia": "Ciudad A"
+  },
+  {
+    "persona_id": 12,
+    "nombre": "Gonzalo Soto",
+    "genero": "Masculino",
+    "edad_rango": "51-65",
+    "ciudad_residencia": "Ciudad C"
+  },
+  {
+    "persona_id": 13,
+    "nombre": "Carlos Rojas",
+    "genero": "Masculino",
+    "edad_rango": "36-50",
+    "ciudad_residencia": "Ciudad A"
+  },
+  {
+    "persona_id": 14,
+    "nombre": "Bruno Vargas",
+    "genero": "Masculino",
+    "edad_rango": "26-35",
+    "ciudad_residencia": "Ciudad C"
+  },
+  {
+    "persona_id": 15,
+    "nombre": "Carlos Silva",
+    "genero": "Masculino",
+    "edad_rango": "51-65",
+    "ciudad_residencia": "Ciudad B"
+  },
+  {
+    "persona_id": 16,
+    "nombre": "Ignacio Pérez",
+    "genero": "Masculino",
+    "edad_rango": "36-50",
+    "ciudad_residencia": "Ciudad A"
+  },
+  {
+    "persona_id": 17,
+    "nombre": "Ana Rojas",
+    "genero": "Femenino",
+    "edad_rango": "51-65",
+    "ciudad_residencia": "Ciudad B"
+  },
+  {
+    "persona_id": 18,
+    "nombre": "Josefa Rojas",
+    "genero": "Femenino",
+    "edad_rango": "26-35",
+    "ciudad_residencia": "Ciudad C"
+  },
+  {
+    "persona_id": 19,
+    "nombre": "Helena López",
+    "genero": "Femenino",
+    "edad_rango": "36-50",
+    "ciudad_residencia": "Ciudad A"
+  },
+  {
+    "persona_id": 20,
+    "nombre": "Isabel Castro",
+    "genero": "Femenino",
+    "edad_rango": "36-50",
+    "ciudad_residencia": "Ciudad C"
+  }
+]

@@ -1,0 +1,142 @@
+[
+  {
+    "centro_comercial_id": 1,
+    "nombre_centro": "Mall 1",
+    "ciudad": "Ciudad B",
+    "superficie_m2": 50000,
+    "fecha_apertura": "2006-02-22"
+  },
+  {
+    "centro_comercial_id": 2,
+    "nombre_centro": "Mall 2",
+    "ciudad": "Ciudad B",
+    "superficie_m2": 65000,
+    "fecha_apertura": "2011-07-15"
+  },
+  {
+    "centro_comercial_id": 3,
+    "nombre_centro": "Mall 3",
+    "ciudad": "Ciudad C",
+    "superficie_m2": 40000,
+    "fecha_apertura": "2015-11-21"
+  },
+  {
+    "centro_comercial_id": 4,
+    "nombre_centro": "Mall 4",
+    "ciudad": "Ciudad A",
+    "superficie_m2": 40000,
+    "fecha_apertura": "2011-12-11"
+  },
+  {
+    "centro_comercial_id": 5,
+    "nombre_centro": "Mall 5",
+    "ciudad": "Ciudad A",
+    "superficie_m2": 50000,
+    "fecha_apertura": "2008-04-18"
+  },
+  {
+    "centro_comercial_id": 6,
+    "nombre_centro": "Mall 6",
+    "ciudad": "Ciudad B",
+    "superficie_m2": 50000,
+    "fecha_apertura": "2011-03-09"
+  },
+  {
+    "centro_comercial_id": 7,
+    "nombre_centro": "Mall 7",
+    "ciudad": "Ciudad B",
+    "superficie_m2": 50000,
+    "fecha_apertura": "2018-02-15"
+  },
+  {
+    "centro_comercial_id": 8,
+    "nombre_centro": "Mall 8",
+    "ciudad": "Ciudad C",
+    "superficie_m2": 40000,
+    "fecha_apertura": "2005-11-18"
+  },
+  {
+    "centro_comercial_id": 9,
+    "nombre_centro": "Mall 9",
+    "ciudad": "Ciudad A",
+    "superficie_m2": 40000,
+    "fecha_apertura": "2017-04-06"
+  },
+  {
+    "centro_comercial_id": 10,
+    "nombre_centro": "Mall 10",
+    "ciudad": "Ciudad B",
+    "superficie_m2": 80000,
+    "fecha_apertura": "2012-04-28"
+  },
+  {
+    "centro_comercial_id": 11,
+    "nombre_centro": "Mall 11",
+    "ciudad": "Ciudad B",
+    "superficie_m2": 40000,
+    "fecha_apertura": "2007-07-01"
+  },
+  {
+    "centro_comercial_id": 12,
+    "nombre_centro": "Mall 12",
+    "ciudad": "Ciudad B",
+    "superficie_m2": 65000,
+    "fecha_apertura": "2017-08-10"
+  },
+  {
+    "centro_comercial_id": 13,
+    "nombre_centro": "Mall 13",
+    "ciudad": "Ciudad B",
+    "superficie_m2": 80000,
+    "fecha_apertura": "2007-04-10"
+  },
+  {
+    "centro_comercial_id": 14,
+    "nombre_centro": "Mall 14",
+    "ciudad": "Ciudad A",
+    "superficie_m2": 40000,
+    "fecha_apertura": "2014-12-18"
+  },
+  {
+    "centro_comercial_id": 15,
+    "nombre_centro": "Mall 15",
+    "ciudad": "Ciudad A",
+    "superficie_m2": 65000,
+    "fecha_apertura": "2005-01-19"
+  },
+  {
+    "centro_comercial_id": 16,
+    "nombre_centro": "Mall 16",
+    "ciudad": "Ciudad B",
+    "superficie_m2": 50000,
+    "fecha_apertura": "2005-09-03"
+  },
+  {
+    "centro_comercial_id": 17,
+    "nombre_centro": "Mall 17",
+    "ciudad": "Ciudad A",
+    "superficie_m2": 40000,
+    "fecha_apertura": "2014-02-22"
+  },
+  {
+    "centro_comercial_id": 18,
+    "nombre_centro": "Mall 18",
+    "ciudad": "Ciudad A",
+    "superficie_m2": 80000,
+    "fecha_apertura": "2006-10-08"
+  },
+  {
+    "centro_comercial_id": 19,
+    "nombre_centro": "Mall 19",
+    "ciudad": "Ciudad C",
+    "superficie_m2": 40000,
+    "fecha_apertura": "2014-02-14"
+  },
+  {
+    "centro_comercial_id": 20,
+    "nombre_centro": "Mall 20",
+    "ciudad": "Ciudad C",
+    "superficie_m2": 65000,
+    "fecha_apertura": "2009-04-22"
+  }
+]

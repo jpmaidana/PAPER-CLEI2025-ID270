@@ -1,0 +1,142 @@
+[
+  {
+    "tienda_id": 1,
+    "nombre_tienda": "Tienda 1",
+    "sector_id": 1,
+    "categoria": "Hogar",
+    "metraje": 300
+  },
+  {
+    "tienda_id": 2,
+    "nombre_tienda": "Tienda 2",
+    "sector_id": 5,
+    "categoria": "Deportes",
+    "metraje": 90
+  },
+  {
+    "tienda_id": 3,
+    "nombre_tienda": "Tienda 3",
+    "sector_id": 6,
+    "categoria": "Deportes",
+    "metraje": 110
+  },
+  {
+    "tienda_id": 4,
+    "nombre_tienda": "Tienda 4",
+    "sector_id": 18,
+    "categoria": "Deportes",
+    "metraje": 110
+  },
+  {
+    "tienda_id": 5,
+    "nombre_tienda": "Tienda 5",
+    "sector_id": 18,
+    "categoria": "Moda",
+    "metraje": 60
+  },
+  {
+    "tienda_id": 6,
+    "nombre_tienda": "Tienda 6",
+    "sector_id": 3,
+    "categoria": "Deportes",
+    "metraje": 80
+  },
+  {
+    "tienda_id": 7,
+    "nombre_tienda": "Tienda 7",
+    "sector_id": 18,
+    "categoria": "Moda",
+    "metraje": 300
+  },
+  {
+    "tienda_id": 8,
+    "nombre_tienda": "Tienda 8",
+    "sector_id": 12,
+    "categoria": "Cine",
+    "metraje": 120
+  },
+  {
+    "tienda_id": 9,
+    "nombre_tienda": "Tienda 9",
+    "sector_id": 5,
+    "categoria": "Restaurante",
+    "metraje": 80
+  },
+  {
+    "tienda_id": 10,
+    "nombre_tienda": "Tienda 10",
+    "sector_id": 2,
+    "categoria": "Hogar",
+    "metraje": 90
+  },
+  {
+    "tienda_id": 11,
+    "nombre_tienda": "Tienda 11",
+    "sector_id": 2,
+    "categoria": "Hogar",
+    "metraje": 80
+  },
+  {
+    "tienda_id": 12,
+    "nombre_tienda": "Tienda 12",
+    "sector_id": 8,
+    "categoria": "Deportes",
+    "metraje": 60
+  },
+  {
+    "tienda_id": 13,
+    "nombre_tienda": "Tienda 13",
+    "sector_id": 12,
+    "categoria": "Belleza",
+    "metraje": 120
+  },
+  {
+    "tienda_id": 14,
+    "nombre_tienda": "Tienda 14",
+    "sector_id": 14,
+    "categoria": "Cine",
+    "metraje": 150
+  },
+  {
+    "tienda_id": 15,
+    "nombre_tienda": "Tienda 15",
+    "sector_id": 5,
+    "categoria": "Electrónica",
+    "metraje": 300
+  },
+  {
+    "tienda_id": 16,
+    "nombre_tienda": "Tienda 16",
+    "sector_id": 6,
+    "categoria": "Belleza",
+    "metraje": 300
+  },
+  {
+    "tienda_id": 17,
+    "nombre_tienda": "Tienda 17",
+    "sector_id": 6,
+    "categoria": "Restaurante",
+    "metraje": 60
+  },
+  {
+    "tienda_id": 18,
+    "nombre_tienda": "Tienda 18",
+    "sector_id": 6,
+    "categoria": "Deportes",
+    "metraje": 90
+  },
+  {
+    "tienda_id": 19,
+    "nombre_tienda": "Tienda 19",
+    "sector_id": 14,
+    "categoria": "Belleza",
+    "metraje": 150
+  },
+  {
+    "tienda_id": 20,
+    "nombre_tienda": "Tienda 20",
+    "sector_id": 8,
+    "categoria": "Hogar",
+    "metraje": 80
+  }
+]

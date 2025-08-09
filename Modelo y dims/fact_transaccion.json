@@ -1,0 +1,162 @@
+[
+  {
+    "transaccion_id": 1,
+    "tienda_id": 8,
+    "persona_id": null,
+    "fecha_id": 20250716,
+    "monto": 171.0,
+    "cantidad_articulos": 4
+  },
+  {
+    "transaccion_id": 2,
+    "tienda_id": 3,
+    "persona_id": 13,
+    "fecha_id": 20250715,
+    "monto": 239.95,
+    "cantidad_articulos": 2
+  },
+  {
+    "transaccion_id": 3,
+    "tienda_id": 12,
+    "persona_id": 17,
+    "fecha_id": 20250710,
+    "monto": 202.55,
+    "cantidad_articulos": 3
+  },
+  {
+    "transaccion_id": 4,
+    "tienda_id": 18,
+    "persona_id": 15,
+    "fecha_id": 20250714,
+    "monto": 299.02,
+    "cantidad_articulos": 3
+  },
+  {
+    "transaccion_id": 5,
+    "tienda_id": 4,
+    "persona_id": null,
+    "fecha_id": 20250710,
+    "monto": 82.91,
+    "cantidad_articulos": 3
+  },
+  {
+    "transaccion_id": 6,
+    "tienda_id": 6,
+    "persona_id": 16,
+    "fecha_id": 20250704,
+    "monto": 225.44,
+    "cantidad_articulos": 3
+  },
+  {
+    "transaccion_id": 7,
+    "tienda_id": 17,
+    "persona_id": 4,
+    "fecha_id": 20250719,
+    "monto": 293.22,
+    "cantidad_articulos": 2
+  },
+  {
+    "transaccion_id": 8,
+    "tienda_id": 6,
+    "persona_id": 18,
+    "fecha_id": 20250710,
+    "monto": 75.97,
+    "cantidad_articulos": 2
+  },
+  {
+    "transaccion_id": 9,
+    "tienda_id": 2,
+    "persona_id": 5,
+    "fecha_id": 20250709,
+    "monto": 23.2,
+    "cantidad_articulos": 4
+  },
+  {
+    "transaccion_id": 10,
+    "tienda_id": 19,
+    "persona_id": 16,
+    "fecha_id": 20250704,
+    "monto": 263.09,
+    "cantidad_articulos": 4
+  },
+  {
+    "transaccion_id": 11,
+    "tienda_id": 2,
+    "persona_id": 16,
+    "fecha_id": 20250711,
+    "monto": 63.47,
+    "cantidad_articulos": 1
+  },
+  {
+    "transaccion_id": 12,
+    "tienda_id": 3,
+    "persona_id": 2,
+    "fecha_id": 20250703,
+    "monto": 126.21,
+    "cantidad_articulos": 2
+  },
+  {
+    "transaccion_id": 13,
+    "tienda_id": 10,
+    "persona_id": 8,
+    "fecha_id": 20250705,
+    "monto": 245.23,
+    "cantidad_articulos": 1
+  },
+  {
+    "transaccion_id": 14,
+    "tienda_id": 20,
+    "persona_id": 20,
+    "fecha_id": 20250718,
+    "monto": 231.69,
+    "cantidad_articulos": 2
+  },
+  {
+    "transaccion_id": 15,
+    "tienda_id": 15,
+    "persona_id": 19,
+    "fecha_id": 20250717,
+    "monto": 120.31,
+    "cantidad_articulos": 4
+  },
+  {
+    "transaccion_id": 16,
+    "tienda_id": 2,
+    "persona_id": null,
+    "fecha_id": 20250710,
+    "monto": 174.9,
+    "cantidad_articulos": 1
+  },
+  {
+    "transaccion_id": 17,
+    "tienda_id": 9,
+    "persona_id": null,
+    "fecha_id": 20250707,
+    "monto": 191.4,
+    "cantidad_articulos": 2
+  },
+  {
+    "transaccion_id": 18,
+    "tienda_id": 3,
+    "persona_id": 14,
+    "fecha_id": 20250708,
+    "monto": 60.41,
+    "cantidad_articulos": 4
+  },
+  {
+    "transaccion_id": 19,
+    "tienda_id": 2,
+    "persona_id": 10,
+    "fecha_id": 20250720,
+    "monto": 146.27,
+    "cantidad_articulos": 4
+  },
+  {
+    "transaccion_id": 20,
+    "tienda_id": 9,
+    "persona_id": null,
+    "fecha_id": 20250703,
+    "monto": 209.34,
+    "cantidad_articulos": 5
+  }
+]

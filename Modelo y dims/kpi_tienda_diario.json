@@ -1,0 +1,202 @@
+[
+  {
+    "tienda_id": 16,
+    "fecha_id": 20250708,
+    "visitas_tienda": 243,
+    "visitantes_unicos_tienda": 215,
+    "transacciones": 37,
+    "monto_total_ventas": 4290.57,
+    "tasa_conversion_tienda": 15.23,
+    "permanencia_promedio_tienda_min": 29.2
+  },
+  {
+    "tienda_id": 17,
+    "fecha_id": 20250719,
+    "visitas_tienda": 179,
+    "visitantes_unicos_tienda": 119,
+    "transacciones": 111,
+    "monto_total_ventas": 11649.93,
+    "tasa_conversion_tienda": 62.01,
+    "permanencia_promedio_tienda_min": 52.3
+  },
+  {
+    "tienda_id": 10,
+    "fecha_id": 20250711,
+    "visitas_tienda": 68,
+    "visitantes_unicos_tienda": 54,
+    "transacciones": 4,
+    "monto_total_ventas": 710.85,
+    "tasa_conversion_tienda": 5.88,
+    "permanencia_promedio_tienda_min": 17.0
+  },
+  {
+    "tienda_id": 18,
+    "fecha_id": 20250712,
+    "visitas_tienda": 56,
+    "visitantes_unicos_tienda": 45,
+    "transacciones": 0,
+    "monto_total_ventas": 0.0,
+    "tasa_conversion_tienda": 0.0,
+    "permanencia_promedio_tienda_min": 23.2
+  },
+  {
+    "tienda_id": 4,
+    "fecha_id": 20250715,
+    "visitas_tienda": 198,
+    "visitantes_unicos_tienda": 151,
+    "transacciones": 149,
+    "monto_total_ventas": 16256.61,
+    "tasa_conversion_tienda": 75.25,
+    "permanencia_promedio_tienda_min": 29.1
+  },
+  {
+    "tienda_id": 5,
+    "fecha_id": 20250716,
+    "visitas_tienda": 124,
+    "visitantes_unicos_tienda": 80,
+    "transacciones": 44,
+    "monto_total_ventas": 4503.6,
+    "tasa_conversion_tienda": 35.48,
+    "permanencia_promedio_tienda_min": 52.3
+  },
+  {
+    "tienda_id": 14,
+    "fecha_id": 20250704,
+    "visitas_tienda": 155,
+    "visitantes_unicos_tienda": 136,
+    "transacciones": 124,
+    "monto_total_ventas": 13079.71,
+    "tasa_conversion_tienda": 80.0,
+    "permanencia_promedio_tienda_min": 36.3
+  },
+  {
+    "tienda_id": 3,
+    "fecha_id": 20250719,
+    "visitas_tienda": 82,
+    "visitantes_unicos_tienda": 71,
+    "transacciones": 39,
+    "monto_total_ventas": 4237.67,
+    "tasa_conversion_tienda": 47.56,
+    "permanencia_promedio_tienda_min": 58.4
+  },
+  {
+    "tienda_id": 15,
+    "fecha_id": 20250702,
+    "visitas_tienda": 220,
+    "visitantes_unicos_tienda": 178,
+    "transacciones": 173,
+    "monto_total_ventas": 17648.12,
+    "tasa_conversion_tienda": 78.64,
+    "permanencia_promedio_tienda_min": 46.0
+  },
+  {
+    "tienda_id": 12,
+    "fecha_id": 20250713,
+    "visitas_tienda": 300,
+    "visitantes_unicos_tienda": 184,
+    "transacciones": 154,
+    "monto_total_ventas": 15925.1,
+    "tasa_conversion_tienda": 51.33,
+    "permanencia_promedio_tienda_min": 17.7
+  },
+  {
+    "tienda_id": 16,
+    "fecha_id": 20250710,
+    "visitas_tienda": 284,
+    "visitantes_unicos_tienda": 171,
+    "transacciones": 27,
+    "monto_total_ventas": 2889.95,
+    "tasa_conversion_tienda": 9.51,
+    "permanencia_promedio_tienda_min": 31.5
+  },
+  {
+    "tienda_id": 16,
+    "fecha_id": 20250717,
+    "visitas_tienda": 243,
+    "visitantes_unicos_tienda": 164,
+    "transacciones": 155,
+    "monto_total_ventas": 17184.79,
+    "tasa_conversion_tienda": 63.79,
+    "permanencia_promedio_tienda_min": 54.7
+  },
+  {
+    "tienda_id": 7,
+    "fecha_id": 20250706,
+    "visitas_tienda": 217,
+    "visitantes_unicos_tienda": 184,
+    "transacciones": 131,
+    "monto_total_ventas": 14550.06,
+    "tasa_conversion_tienda": 60.37,
+    "permanencia_promedio_tienda_min": 26.4
+  },
+  {
+    "tienda_id": 19,
+    "fecha_id": 20250711,
+    "visitas_tienda": 174,
+    "visitantes_unicos_tienda": 134,
+    "transacciones": 77,
+    "monto_total_ventas": 7610.38,
+    "tasa_conversion_tienda": 44.25,
+    "permanencia_promedio_tienda_min": 53.8
+  },
+  {
+    "tienda_id": 1,
+    "fecha_id": 20250709,
+    "visitas_tienda": 293,
+    "visitantes_unicos_tienda": 249,
+    "transacciones": 148,
+    "monto_total_ventas": 15428.08,
+    "tasa_conversion_tienda": 50.51,
+    "permanencia_promedio_tienda_min": 46.0
+  },
+  {
+    "tienda_id": 4,
+    "fecha_id": 20250701,
+    "visitas_tienda": 55,
+    "visitantes_unicos_tienda": 44,
+    "transacciones": 35,
+    "monto_total_ventas": 3344.59,
+    "tasa_conversion_tienda": 63.64,
+    "permanencia_promedio_tienda_min": 14.7
+  },
+  {
+    "tienda_id": 20,
+    "fecha_id": 20250705,
+    "visitas_tienda": 163,
+    "visitantes_unicos_tienda": 138,
+    "transacciones": 51,
+    "monto_total_ventas": 5674.74,
+    "tasa_conversion_tienda": 31.29,
+    "permanencia_promedio_tienda_min": 34.0
+  },
+  {
+    "tienda_id": 13,
+    "fecha_id": 20250711,
+    "visitas_tienda": 230,
+    "visitantes_unicos_tienda": 151,
+    "transacciones": 2,
+    "monto_total_ventas": 204.08,
+    "tasa_conversion_tienda": 0.87,
+    "permanencia_promedio_tienda_min": 14.9
+  },
+  {
+    "tienda_id": 18,
+    "fecha_id": 20250719,
+    "visitas_tienda": 123,
+    "visitantes_unicos_tienda": 101,
+    "transacciones": 47,
+    "monto_total_ventas": 4496.72,
+    "tasa_conversion_tienda": 38.21,
+    "permanencia_promedio_tienda_min": 29.6
+  },
+  {
+    "tienda_id": 4,
+    "fecha_id": 20250718,
+    "visitas_tienda": 105,
+    "visitantes_unicos_tienda": 86,
+    "transacciones": 41,
+    "monto_total_ventas": 4180.83,
+    "tasa_conversion_tienda": 39.05,
+    "permanencia_promedio_tienda_min": 19.9
+  }
+]

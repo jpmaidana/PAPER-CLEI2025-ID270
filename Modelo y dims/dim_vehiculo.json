@@ -1,0 +1,122 @@
+[
+  {
+    "vehiculo_id": 1,
+    "placa": "MLH-241",
+    "tipo_vehiculo": "Camioneta",
+    "persona_id": 19
+  },
+  {
+    "vehiculo_id": 2,
+    "placa": "DEU-263",
+    "tipo_vehiculo": "Camioneta",
+    "persona_id": 2
+  },
+  {
+    "vehiculo_id": 3,
+    "placa": "MMT-579",
+    "tipo_vehiculo": "Camioneta",
+    "persona_id": 3
+  },
+  {
+    "vehiculo_id": 4,
+    "placa": "AVX-217",
+    "tipo_vehiculo": "Camioneta",
+    "persona_id": 18
+  },
+  {
+    "vehiculo_id": 5,
+    "placa": "YIY-756",
+    "tipo_vehiculo": "Moto",
+    "persona_id": null
+  },
+  {
+    "vehiculo_id": 6,
+    "placa": "FOA-839",
+    "tipo_vehiculo": "Camioneta",
+    "persona_id": 14
+  },
+  {
+    "vehiculo_id": 7,
+    "placa": "YFQ-208",
+    "tipo_vehiculo": "Camioneta",
+    "persona_id": 17
+  },
+  {
+    "vehiculo_id": 8,
+    "placa": "TGE-482",
+    "tipo_vehiculo": "Auto",
+    "persona_id": 17
+  },
+  {
+    "vehiculo_id": 9,
+    "placa": "ATK-600",
+    "tipo_vehiculo": "Auto",
+    "persona_id": 17
+  },
+  {
+    "vehiculo_id": 10,
+    "placa": "ZJH-159",
+    "tipo_vehiculo": "Auto",
+    "persona_id": 12
+  },
+  {
+    "vehiculo_id": 11,
+    "placa": "CCX-597",
+    "tipo_vehiculo": "Auto",
+    "persona_id": null
+  },
+  {
+    "vehiculo_id": 12,
+    "placa": "RYE-231",
+    "tipo_vehiculo": "Camioneta",
+    "persona_id": null
+  },
+  {
+    "vehiculo_id": 13,
+    "placa": "FIQ-993",
+    "tipo_vehiculo": "Camioneta",
+    "persona_id": 18
+  },
+  {
+    "vehiculo_id": 14,
+    "placa": "RYX-806",
+    "tipo_vehiculo": "Auto",
+    "persona_id": 7
+  },
+  {
+    "vehiculo_id": 15,
+    "placa": "MVU-482",
+    "tipo_vehiculo": "Moto",
+    "persona_id": null
+  },
+  {
+    "vehiculo_id": 16,
+    "placa": "ODH-330",
+    "tipo_vehiculo": "Auto",
+    "persona_id": null
+  },
+  {
+    "vehiculo_id": 17,
+    "placa": "RHS-325",
+    "tipo_vehiculo": "Auto",
+    "persona_id": 19
+  },
+  {
+    "vehiculo_id": 18,
+    "placa": "HCB-980",
+    "tipo_vehiculo": "Moto",
+    "persona_id": 2
+  },
+  {
+    "vehiculo_id": 19,
+    "placa": "IVP-319",
+    "tipo_vehiculo": "Camioneta",
+    "persona_id": 8
+  },
+  {
+    "vehiculo_id": 20,
+    "placa": "SPH-903",
+    "tipo_vehiculo": "Moto",
+    "persona_id": 19
+  }
+]

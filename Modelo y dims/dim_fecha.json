@@ -1,0 +1,202 @@
+[
+  {
+    "fecha_id": 20250701,
+    "fecha": "2025-07-01",
+    "anio": 2025,
+    "mes": 7,
+    "dia": 1,
+    "dia_semana": "Martes",
+    "es_finde": false,
+    "trimestre": 3
+  },
+  {
+    "fecha_id": 20250702,
+    "fecha": "2025-07-02",
+    "anio": 2025,
+    "mes": 7,
+    "dia": 2,
+    "dia_semana": "Miércoles",
+    "es_finde": false,
+    "trimestre": 3
+  },
+  {
+    "fecha_id": 20250703,
+    "fecha": "2025-07-03",
+    "anio": 2025,
+    "mes": 7,
+    "dia": 3,
+    "dia_semana": "Jueves",
+    "es_finde": false,
+    "trimestre": 3
+  },
+  {
+    "fecha_id": 20250704,
+    "fecha": "2025-07-04",
+    "anio": 2025,
+    "mes": 7,
+    "dia": 4,
+    "dia_semana": "Viernes",
+    "es_finde": false,
+    "trimestre": 3
+  },
+  {
+    "fecha_id": 20250705,
+    "fecha": "2025-07-05",
+    "anio": 2025,
+    "mes": 7,
+    "dia": 5,
+    "dia_semana": "Sábado",
+    "es_finde": true,
+    "trimestre": 3
+  },
+  {
+    "fecha_id": 20250706,
+    "fecha": "2025-07-06",
+    "anio": 2025,
+    "mes": 7,
+    "dia": 6,
+    "dia_semana": "Domingo",
+    "es_finde": true,
+    "trimestre": 3
+  },
+  {
+    "fecha_id": 20250707,
+    "fecha": "2025-07-07",
+    "anio": 2025,
+    "mes": 7,
+    "dia": 7,
+    "dia_semana": "Lunes",
+    "es_finde": false,
+    "trimestre": 3
+  },
+  {
+    "fecha_id": 20250708,
+    "fecha": "2025-07-08",
+    "anio": 2025,
+    "mes": 7,
+    "dia": 8,
+    "dia_semana": "Martes",
+    "es_finde": false,
+    "trimestre": 3
+  },
+  {
+    "fecha_id": 20250709,
+    "fecha": "2025-07-09",
+    "anio": 2025,
+    "mes": 7,
+    "dia": 9,
+    "dia_semana": "Miércoles",
+    "es_finde": false,
+    "trimestre": 3
+  },
+  {
+    "fecha_id": 20250710,
+    "fecha": "2025-07-10",
+    "anio": 2025,
+    "mes": 7,
+    "dia": 10,
+    "dia_semana": "Jueves",
+    "es_finde": false,
+    "trimestre": 3
+  },
+  {
+    "fecha_id": 20250711,
+    "fecha": "2025-07-11",
+    "anio": 2025,
+    "mes": 7,
+    "dia": 11,
+    "dia_semana": "Viernes",
+    "es_finde": false,
+    "trimestre": 3
+  },
+  {
+    "fecha_id": 20250712,
+    "fecha": "2025-07-12",
+    "anio": 2025,
+    "mes": 7,
+    "dia": 12,
+    "dia_semana": "Sábado",
+    "es_finde": true,
+    "trimestre": 3
+  },
+  {
+    "fecha_id": 20250713,
+    "fecha": "2025-07-13",
+    "anio": 2025,
+    "mes": 7,
+    "dia": 13,
+    "dia_semana": "Domingo",
+    "es_finde": true,
+    "trimestre": 3
+  },
+  {
+    "fecha_id": 20250714,
+    "fecha": "2025-07-14",
+    "anio": 2025,
+    "mes": 7,
+    "dia": 14,
+    "dia_semana": "Lunes",
+    "es_finde": false,
+    "trimestre": 3
+  },
+  {
+    "fecha_id": 20250715,
+    "fecha": "2025-07-15",
+    "anio": 2025,
+    "mes": 7,
+    "dia": 15,
+    "dia_semana": "Martes",
+    "es_finde": false,
+    "trimestre": 3
+  },
+  {
+    "fecha_id": 20250716,
+    "fecha": "2025-07-16",
+    "anio": 2025,
+    "mes": 7,
+    "dia": 16,
+    "dia_semana": "Miércoles",
+    "es_finde": false,
+    "trimestre": 3
+  },
+  {
+    "fecha_id": 20250717,
+    "fecha": "2025-07-17",
+    "anio": 2025,
+    "mes": 7,
+    "dia": 17,
+    "dia_semana": "Jueves",
+    "es_finde": false,
+    "trimestre": 3
+  },
+  {
+    "fecha_id": 20250718,
+    "fecha": "2025-07-18",
+    "anio": 2025,
+    "mes": 7,
+    "dia": 18,
+    "dia_semana": "Viernes",
+    "es_finde": false,
+    "trimestre": 3
+  },
+  {
+    "fecha_id": 20250719,
+    "fecha": "2025-07-19",
+    "anio": 2025,
+    "mes": 7,
+    "dia": 19,
+    "dia_semana": "Sábado",
+    "es_finde": true,
+    "trimestre": 3
+  },
+  {
+    "fecha_id": 20250720,
+    "fecha": "2025-07-20",
+    "anio": 2025,
+    "mes": 7,
+    "dia": 20,
+    "dia_semana": "Domingo",
+    "es_finde": true,
+    "trimestre": 3
+  }
+]
